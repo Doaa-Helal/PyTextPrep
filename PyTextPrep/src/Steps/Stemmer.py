@@ -310,4 +310,11 @@ class PorterStemmer:
 
         return word
 
+    def transform_sentence(self,sent):
+        sent=sent.split()
+        ans=[]
+        for word in sent:
+            ans.append(self.stem(word))
+        return ans
+
 
