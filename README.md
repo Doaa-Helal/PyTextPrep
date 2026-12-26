@@ -4,6 +4,8 @@ PyTextPrep is a small, extensible Python library for preparing text before
 analysis or machine-learning workflows. It provides reusable cleaning,
 filtering, tokenization, morphology, spelling, and n-gram steps.
 
+## Library architecture
+![alt text](Doaa-Helal-PyTextPrep-diagram.png) 
 ## Ready to download package
 
 You can now download the package using: 
