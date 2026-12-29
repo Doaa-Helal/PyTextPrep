@@ -140,6 +140,8 @@ All built-in steps are registered automatically when
 | `porter_stemmer()` | — | List of Porter stems |
 | `lemmatize()` | — | Text with words converted to base forms |
 | `normalize_arabic()` | `taa_marbuta=False` | Normalize Arabic letters and diacritics |
+| `franco_to_arabic()` | `vowels="short"`, `correct=True` | Convert Franco Arabic to Arabic script |
+| `arabic_to_franco()` | — | Convert Arabic script to Franco Arabic |
 | `remove_accents()` | — | Remove Latin accent marks |
 | `ngrams()` | `n` | List of word n-gram tuples |
 | `char_ngrams()` | `n` | List of character n-grams |
